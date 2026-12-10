@@ -1,7 +1,5 @@
 ## 📽️ [6조 최종 데모 발표 보기](https://financial-simulation.github.io/.github/)
 
-브라우저에서 슬라이드로 열려요. 아래는 발표 화면 일부예요.
-
 <img width="1920" height="1080" alt="page-1" src="https://github.com/user-attachments/assets/1ae4d114-6528-432e-a863-1e70056e0606" />
 <img width="1920" height="1080" alt="page-2" src="https://github.com/user-attachments/assets/2d0cc6c4-2884-4691-b898-943cd4ba5cd6" />
 <img width="1920" height="1080" alt="page-3" src="https://github.com/user-attachments/assets/5b7cf265-1b08-499e-99ca-831c91d5552d" />
